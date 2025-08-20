@@ -5,8 +5,8 @@
 
 ### 🚀 Primeiros Passos
 * **[Guia de Setup do Ambiente](wiki/Guia-de-Setup-do-Ambiente)**
-* **[Guia de Contribuição](wiki/Guia-de-Contribuição)**
-* **[Código de Conduta](wiki/Código-de-Conduta)**
+* **[Guia de Contribuição](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Guia-de-Contribui%C3%A7%C3%A3o)**
+* **[Código de Conduta](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/C%C3%B3digo-de-Conduta)**
 
 ---
 
