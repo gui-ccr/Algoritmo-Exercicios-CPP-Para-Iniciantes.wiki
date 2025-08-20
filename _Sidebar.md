@@ -13,16 +13,16 @@
 ### 📚 Trilha de Aprendizagem
 * **[Visão Geral da Trilha](wiki/Trilha-de-Aprendizagem-Cpp)**
 * #### Módulo 1: Fundamentos
-  * [Sintaxe Básica](wiki/Conceitos:-Sintaxe-Básica)
-  * [Estruturas Condicionais](wiki/Conceitos:-Estruturas-Condicionais)
-  * [Estruturas de Repetição](wiki/Conceitos:-Estruturas-de-Repetição)
+  * [Sintaxe Básica](wiki/Conceitos:-Sintaxe-B%C3%A1sica)
+  * [Estruturas Condicionais](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Estruturas-Condicionais)
+  * [Estruturas de Repetição](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Estruturas-de-Repeticao)
 * #### Módulo 2: Organização
-  * [Funções](wiki/Conceitos:-Funções)
-  * [Arrays e Vetores](wiki/Conceitos:-Arrays-e-Vetores)
+  * [Funções](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Fun%C3%A7%C3%B5es)
+  * [Arrays e Vetores](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Arrays-e-Vetores)
 * #### Módulo 3: POO
-  * [Programação Orientada a Objetos](wiki/Conceitos:-Programação-Orientada-a-Objetos)
+  * [Programação Orientada a Objetos](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
 * #### Habilidades Práticas
-   * [Leitura de Código](wiki/Habilidade-Essencial:-Leitura-de-Código)
+   * [Leitura de Código](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Habilidade-Essencial:-Leitura-de-C%C3%B3digo)
 
 ---
 
