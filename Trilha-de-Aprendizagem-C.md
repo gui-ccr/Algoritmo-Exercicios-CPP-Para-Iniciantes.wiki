@@ -18,7 +18,7 @@ Neste módulo, você construirá a base sólida necessária para qualquer progra
 * ### **1.1 - Sintaxe Básica e Variáveis**
     * **O que você vai aprender:** Como escrever seu primeiro "Hello, World!", declarar variáveis, entender os tipos de dados primitivos (`int`, `char`, `double`, etc.) e como usar `cin` e `cout` para interagir com o usuário.
     * **[➡️ Acessar Exercícios](./Fundamentos)**
-    * **[📖 Ler a Teoria na Wiki](wiki/Conceitos:-Sintaxe-Básica)** 
+    * **[📖 Ler a Teoria na Wiki](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Sintaxe-B%C3%A1sica)** 
 
 * ### **1.2 - Estruturas de Controle Condicional**
     * **O que você vai aprender:** Como fazer seu programa tomar decisões usando `if`, `else if`, `else` e a estrutura `switch/case`.
