@@ -98,4 +98,4 @@ int main() {
 
 Agora que você dominou o básico, está pronto para explorar como fazer seu programa tomar decisões!
 
-**[Próximo Tópico: Estruturas de Controle Condicional](wiki/Conceitos:-Estruturas-Condicionais)** 
+**[Próximo Tópico: Estruturas de Controle Condicional](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Estruturas-Condicionais)** 
