@@ -118,4 +118,4 @@ int somar(int a, int b) {
 Agora que você sabe como organizar seu código em blocos reutilizáveis, está pronto para praticar!
 
 * **[➡️ Acessar os Exercícios Práticos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/tree/main/funcao)**
-* **[Próximo Tópico: Arrays e Vetores](wiki/Conceitos:-Arrays-e-Vetores)**
+* **[Próximo Tópico: Arrays e Vetores](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Arrays-e-Vetores)**
