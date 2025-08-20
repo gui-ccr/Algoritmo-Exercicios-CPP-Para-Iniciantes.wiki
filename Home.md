@@ -6,21 +6,30 @@ O objetivo deste espaço é ir além do código. Queremos criar uma base de conh
 
 ---
 
-## 🗺️ Mapa da Wiki: Por Onde Começar?
+## 🗺️ Mapa da Wiki: Um Índice Completo
 
-Tudo aqui foi organizado para facilitar a sua jornada. Use os links abaixo para navegar pelas seções principais:
+Tudo aqui foi organizado para facilitar a sua jornada. Use os links abaixo para navegar por todo o nosso conteúdo.
 
-### **Para Novos Membros**
-* **[Guia de Contribuição](wiki/Guia-de-Contribuição):** O manual completo de como participar, desde a resolução de um desafio até a sugestão de novas ideias. **Leitura obrigatória para quem quer codar junto!**
-* **[Guia de Setup do Ambiente](wiki/Guia-de-Setup-do-Ambiente):** Travado na instalação? Aqui você encontra o passo a passo para configurar um compilador C++ e as ferramentas necessárias no seu sistema (Windows, Linux, Mac).
+### **🚀 Para Começar (Novos Membros)**
+* **[Guia de Setup do Ambiente](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Setup-do-Seu-Ambiente):** Passo a passo para configurar seu computador para programar em C++.
+* **[Guia de Contribuição](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Guia-de-Contribui%C3%A7%C3%A3o):** O manual completo de como participar do nosso grupo de estudos.
+* **[Código de Conduta](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/C%C3%B3digo-de-Conduta):** Nossas regras para manter uma comunidade amigável e produtiva.
 
-### **Material de Estudo**
-* **[Trilha de Aprendizagem C++](wiki/Trilha-de-Aprendizagem-C++):** O coração da nossa Wiki. É o índice de todo o conteúdo teórico, organizado em uma sequência lógica de aprendizado.
-* **[Glossário de Conceitos](wiki/Glossário-de-Conceitos):** Uma referência rápida para os termos e conceitos mais importantes que usamos nos exercícios.
-
-### **Comunidade**
-* **[Código de Conduta](wiki/Código-de-Conduta):** As regrinhas básicas para mantermos nosso ambiente amigável, respeitoso e produtivo para todos.
+### **📚 Material de Estudo**
+* **[Trilha de Aprendizagem C++](wiki/Trilha-de-Aprendizagem-C++):** A página principal do nosso currículo, com links para os exercícios práticos.
+    * **Módulo 1: Fundamentos Essenciais**
+        * [Sintaxe Básica](wiki/Conceitos:-Sintaxe-B%C3%A1sica)
+        * [Estruturas Condicionais](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Estruturas-Condicionais)
+        * [Estruturas de Repetição](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Estruturas-de-Repeticao)
+    * **Módulo 2: Organização de Código**
+        * [Funções](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Fun%C3%A7%C3%B5es)
+        * [Arrays e Vetores](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Arrays-e-Vetores)
+    * **Módulo 3: Programação Orientada a Objetos**
+        * [Programação Orientada a Objetos](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Conceitos:-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
+    * **Habilidades Práticas**
+        * [Leitura de Código](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Habilidade-Essencial:-Leitura-de-C%C3%B3digo)
+        * **[Glossário de Conceitos](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Gloss%C3%A1rio-de-Conceito)**
 
 ---
 
-> Este é um projeto vivo! Se você sentir falta de alguma informação, encontrar um erro ou tiver uma ideia para uma nova página, não hesite em abrir uma **[Issue](https://github.com/gui-ccr/grupo-estudo-cpp/issues)** ou iniciar uma **[Discussão](https://github.com/gui-ccr/grupo-estudo-cpp/discussions)**. A construção desta Wiki é um esforço de toda a comunidade.
+> Este é um projeto vivo! Se você sentir falta de alguma informação, encontrar um erro ou tiver uma ideia para uma nova página, não hesite em abrir uma **[Issue](https://github.com/gui-ccr/exercicios-resolvidos-cpp--para-iniciantes/issues)** ou iniciar uma **[Discussão](https://github.com/gui-ccr/exercicios-resolvidos-cpp--para-iniciantes/discussions)**. A construção desta Wiki é um esforço de toda a comunidade.
