@@ -27,7 +27,7 @@
 ---
 
 ### 📖 Recursos Adicionais
-* **[Glossário de Conceitos](wiki/Glossário-de-Conceitos)**
+* **[Glossário de Conceitos](https://github.com/gui-ccr/Algoritmo-Exercicios-CPP-Para-Iniciantes/wiki/Gloss%C3%A1rio-de-Conceito)**
 
 ---
 
