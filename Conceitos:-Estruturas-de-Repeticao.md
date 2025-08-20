@@ -103,4 +103,4 @@ int main() {
 Agora você já sabe como automatizar tarefas repetitivas! Está pronto para praticar?
 
 * **[➡️ Acessar os Exercícios Práticos](./Estruturas_repeticao)**
-* **[Próximo Tópico: Funções](wiki/Conceitos:-Funções)** *(link para a próxima página que criaremos)*
+* **[Próximo Tópico: Funções](wiki/Conceitos:-Funções)**
