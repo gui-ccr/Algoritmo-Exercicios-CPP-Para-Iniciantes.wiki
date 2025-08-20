@@ -156,4 +156,4 @@ O animal faz um barulho...
 A POO é um mundo vasto, mas com o domínio desses três pilares, você está pronto para construir sistemas muito mais complexos e organizados.
 
 * **[➡️ Acessar os Exercícios Práticos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/tree/main/POO)**
-* **[Próximo Tópico: Leitura de Codigo]()** 
+* **[Próximo Tópico: Leitura de Codigo](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Habilidade-Essencial:-Leitura-de-C%C3%B3digo)** 
