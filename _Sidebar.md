@@ -11,7 +11,7 @@
 ---
 
 ### 📚 Trilha de Aprendizagem
-* **[Visão Geral da Trilha](wiki/Trilha-de-Aprendizagem-C++)**
+* **[Visão Geral da Trilha](wiki/Trilha-de-Aprendizagem-Cpp)**
 * #### Módulo 1: Fundamentos
   * [Sintaxe Básica](wiki/Conceitos:-Sintaxe-Básica)
   * [Estruturas Condicionais](wiki/Conceitos:-Estruturas-Condicionais)
