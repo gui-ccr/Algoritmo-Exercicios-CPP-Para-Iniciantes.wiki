@@ -124,4 +124,4 @@ int main() {
 Agora que você sabe como organizar coleções de dados, está pronto para o próximo grande passo no mundo do C++.
 
 * **[➡️ Acessar os Exercícios Práticos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/tree/main/Listas-Arrays)**
-* **[Próximo Tópico: Programação Orientada a Objetos](wiki/Conceitos:-Programação-Orientada-a-Objetos)** *(link para a próxima página que criaremos)*
+* **[Próximo Tópico: Programação Orientada a Objetos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)**
