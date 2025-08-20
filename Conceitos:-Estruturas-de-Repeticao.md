@@ -102,5 +102,5 @@ int main() {
 
 Agora você já sabe como automatizar tarefas repetitivas! Está pronto para praticar?
 
-* **[➡️ Acessar os Exercícios Práticos](./Estruturas_repeticao)**
-* **[Próximo Tópico: Funções](wiki/Conceitos:-Funções)**
+* **[➡️ Acessar os Exercícios Práticos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/tree/main/Estruturas_repeticao)**
+* **[Próximo Tópico: Funções](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Fun%C3%A7%C3%B5es)**
