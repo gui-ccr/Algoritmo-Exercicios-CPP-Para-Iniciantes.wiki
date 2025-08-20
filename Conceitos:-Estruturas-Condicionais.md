@@ -136,4 +136,4 @@ int main() {
 Agora que você sabe como controlar o fluxo do seu programa, está pronto para praticar!
 
 * **[➡️ Acessar os Exercícios Práticos](./Estrutura_Condicional)**
-* **[Próximo Tópico: Estruturas de Repetição](wiki/Conceitos:-Estruturas-de-Repetição)** *(link para a próxima página que criaremos)*
+* **[Próximo Tópico: Estruturas de Repetição](wiki/Conceitos:-Estruturas-de-Repetição)**
