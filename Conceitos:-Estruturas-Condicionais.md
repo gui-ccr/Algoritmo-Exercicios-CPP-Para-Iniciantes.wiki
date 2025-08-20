@@ -135,5 +135,5 @@ int main() {
 
 Agora que você sabe como controlar o fluxo do seu programa, está pronto para praticar!
 
-* **[➡️ Acessar os Exercícios Práticos](./Estrutura_Condicional)**
-* **[Próximo Tópico: Estruturas de Repetição](wiki/Conceitos:-Estruturas-de-Repetição)**
+* **[➡️ Acessar os Exercícios Práticos](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/tree/main/Estrutura_Condicional)**
+* **[Próximo Tópico: Estruturas de Repetição](https://github.com/gui-ccr/Exercicios-Resolvidos-CPP--Para-Iniciantes/wiki/Conceitos:-Estruturas-de-Repeticao)**
